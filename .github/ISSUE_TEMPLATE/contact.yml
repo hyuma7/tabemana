@@ -1,0 +1,16 @@
+name: お問い合わせ
+description: たべまなへのご質問・不具合のご報告・ご要望
+title: "[お問い合わせ] "
+body:
+  - type: textarea
+    id: body
+    attributes:
+      label: 内容
+      description: 不具合の場合は、どの画面で何をしたらどうなったかを書いてください。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: お使いの端末（わかれば）
+      placeholder: 例）iPhone 15、iOS 27
